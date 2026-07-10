@@ -3,16 +3,16 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<link rel="stylesheet" href="style.css" type="text/css" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link
 			href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
 			rel="stylesheet"
 		/>
-		<title>WanderVista – Your Most Reliable Travel Community</title>
+		<link rel="stylesheet" href="./style.css" type="text/css"/>
+        <title>WanderVista – Your Most Reliable Travel Community</title>
 	</head>
 	<body>
-        <!-- TOP BAR -->
+		<!-- TOP BAR -->
 		<div id="topbar">
 			<div class="inner">
 				<div class="topbar-links">
@@ -65,7 +65,769 @@
 				</button>
 			</div>
 		</nav>
-        
+
+		<!-- Mobile nav -->
+		<div
+			id="mobile-nav"
+			role="dialog"
+			aria-modal="true"
+			aria-label="Mobile navigation"
+		>
+			<div class="mobile-nav-panel">
+				<a href="#hero">Home</a>
+				<a href="#">Weekend Trips</a>
+				<a href="#">Mountain Tours</a>
+				<a href="#">Backpacking</a>
+				<a href="#">Treks &amp; Trails</a>
+				<a href="#">Pilgrimage Package</a>
+				<a href="#">Blog</a>
+				<a href="tel:+18005550199" style="color: var(--green); margin-top: 16px"
+					>📞 +1-800-555-0199</a
+				>
+			</div>
+		</div>
+
+		<!-- HERO -->
+		<section id="hero" aria-labelledby="hero-title">
+			<div class="hero-bg"></div>
+			<div class="hero-lines" aria-hidden="true"></div>
+			<div class="hero-content">
+				<span class="hero-eyebrow">Your Most Reliable Travel Community</span>
+				<h1 class="hero-title" id="hero-title">
+					Explore the World with<br />
+					<em>WanderVista</em> &amp; Create Stories<br />Worth Sharing
+				</h1>
+				<p class="hero-sub">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Group tours,
+					weekend escapes &amp; backpacking adventures — crafted for
+					unforgettable memories.
+				</p>
+				<div class="hero-btns">
+					<a href="#tours" class="btn-primary">Explore Trips</a>
+					<a href="tel:+18005550199" class="btn-outline">📞 Talk to Us</a>
+				</div>
+			</div>
+			<div class="hero-scroll" aria-hidden="true">
+				<div class="hero-scroll-line"></div>
+				<span>Scroll</span>
+			</div>
+		</section>
+
+		<!-- STATS -->
+		<div id="stats" aria-label="Key statistics">
+			<div class="stats-inner">
+				<div class="reveal">
+					<div class="stat-num" data-count="5000">0</div>
+					<div class="stat-label">Happy Travellers</div>
+				</div>
+				<div class="reveal">
+					<div class="stat-num" data-count="120">0</div>
+					<div class="stat-label">Trips Completed</div>
+				</div>
+				<div class="reveal">
+					<div class="stat-num" data-count="25">0</div>
+					<div class="stat-label">Destinations</div>
+				</div>
+				<div class="reveal">
+					<div class="stat-num" data-count="4">0</div>
+					<div class="stat-label">Years of Experience</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- TOUR CATEGORIES — CAROUSEL -->
+		<section id="categories" class="section" aria-labelledby="cat-title">
+			<div class="section-inner">
+				<div class="section-head">
+					<div class="reveal">
+						<span class="section-eyebrow">Wonderful Places For You</span>
+						<h2 class="section-title" id="cat-title">Tour Categories</h2>
+					</div>
+					<a href="#" class="btn-link reveal">View All →</a>
+				</div>
+
+				<div class="carousel" id="cat-carousel">
+					<button class="car-btn car-prev" aria-label="Previous category">
+						&#8592;
+					</button>
+					<div class="car-track-wrap">
+						<div class="car-track" id="cat-track">
+							<div class="cat-card">
+								<img
+									src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80"
+									alt="Treks and Trails"
+									loading="lazy"
+								/>
+								<div class="cat-overlay">
+									<div class="cat-name">Treks &amp; Trails</div>
+									<span class="cat-link">See more →</span>
+								</div>
+							</div>
+
+							<div class="cat-card">
+								<img
+									src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80"
+									alt="Mountain Valley Tour"
+									loading="lazy"
+								/>
+								<div class="cat-overlay">
+									<div class="cat-name">Mountain Valley Tour</div>
+									<span class="cat-link">See more →</span>
+								</div>
+							</div>
+
+							<div class="cat-card">
+								<img
+									src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=600&q=80"
+									alt="Weekend Getaways"
+									loading="lazy"
+								/>
+								<div class="cat-overlay">
+									<div class="cat-name">Weekend Getaways</div>
+									<span class="cat-link">See more →</span>
+								</div>
+							</div>
+
+							<div class="cat-card">
+								<img
+									src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&q=80"
+									alt="Backpacking Trips"
+									loading="lazy"
+								/>
+								<div class="cat-overlay">
+									<div class="cat-name">Backpacking Trips</div>
+									<span class="cat-link">See more →</span>
+								</div>
+							</div>
+
+							<div class="cat-card">
+								<img
+									src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=600&q=80"
+									alt="Pilgrimage Package"
+									loading="lazy"
+								/>
+								<div class="cat-overlay">
+									<div class="cat-name">Pilgrimage Package</div>
+									<span class="cat-link">See more →</span>
+								</div>
+							</div>
+
+							<div class="cat-card">
+								<img
+									src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=600&q=80"
+									alt="Adventure Sports"
+									loading="lazy"
+								/>
+								<div class="cat-overlay">
+									<div class="cat-name">Adventure Sports</div>
+									<span class="cat-link">See more →</span>
+								</div>
+							</div>
+
+							<div class="cat-card">
+								<img
+									src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600&q=80"
+									alt="Desert Expeditions"
+									loading="lazy"
+								/>
+								<div class="cat-overlay">
+									<div class="cat-name">Desert Expeditions</div>
+									<span class="cat-link">See more →</span>
+								</div>
+							</div>
+						</div>
+					</div>
+					<button class="car-btn car-next" aria-label="Next category">
+						&#8594;
+					</button>
+					<div class="car-dots" id="cat-dots" role="tablist"></div>
+				</div>
+			</div>
+		</section>
+
+		<!-- POPULAR DESTINATIONS -->
+		<section id="destinations" class="section" aria-labelledby="dest-title">
+			<div class="section-inner">
+				<div class="section-head">
+					<div class="reveal">
+						<span class="section-eyebrow">Top Destination</span>
+						<h2 class="section-title" id="dest-title">Popular Destinations</h2>
+						<p class="section-sub">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Explore
+							breathtaking landscapes — from snow-capped mountain passes to
+							golden desert dunes.
+						</p>
+					</div>
+				</div>
+				<div class="dest-grid">
+					<div class="dest-card reveal" style="--d: 0.1s">
+						<img
+							src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80"
+							alt="Northern Peaks"
+							loading="lazy"
+						/>
+						<div class="dest-overlay">
+							<div class="dest-count">3 Packages</div>
+							<div class="dest-name">Northern Peaks</div>
+							<a href="#" class="dest-view">View All →</a>
+						</div>
+					</div>
+					<div class="dest-card reveal" style="--d: 0.2s">
+						<img
+							src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=700&q=80"
+							alt="Highland Valley"
+							loading="lazy"
+						/>
+						<div class="dest-overlay">
+							<div class="dest-count">12 Packages</div>
+							<div class="dest-name">Highland Valley</div>
+							<a href="#" class="dest-view">View All →</a>
+						</div>
+					</div>
+					<div class="dest-card reveal" style="--d: 0.3s">
+						<img
+							src="https://images.unsplash.com/photo-1573348722427-f1d6819fdf98?w=700&q=80"
+							alt="River Gorge"
+							loading="lazy"
+						/>
+						<div class="dest-overlay">
+							<div class="dest-count">8 Packages</div>
+							<div class="dest-name">River Gorge</div>
+							<a href="#" class="dest-view">View All →</a>
+						</div>
+					</div>
+					<div class="dest-card reveal" style="--d: 0.2s">
+						<img
+							src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=700&q=80"
+							alt="Desert Dunes"
+							loading="lazy"
+						/>
+						<div class="dest-overlay">
+							<div class="dest-count">5 Packages</div>
+							<div class="dest-name">Desert Dunes</div>
+							<a href="#" class="dest-view">View All →</a>
+						</div>
+					</div>
+					<div class="dest-card reveal" style="--d: 0.3s">
+						<img
+							src="https://images.unsplash.com/photo-1587474260584-136574528ed5?w=700&q=80"
+							alt="Rainforest Trails"
+							loading="lazy"
+						/>
+						<div class="dest-overlay">
+							<div class="dest-count">4 Packages</div>
+							<div class="dest-name">Rainforest Trails</div>
+							<a href="#" class="dest-view">View All →</a>
+						</div>
+					</div>
+					<div class="dest-card reveal" style="--d: 0.4s">
+						<img
+							src="https://images.unsplash.com/photo-1548013146-72479768bada?w=700&q=80"
+							alt="Alpine Lakes"
+							loading="lazy"
+						/>
+						<div class="dest-overlay">
+							<div class="dest-count">Coming Soon</div>
+							<div class="dest-name">Alpine Lakes</div>
+							<a href="#" class="dest-view">View All →</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- POPULAR TOURS — CAROUSEL -->
+		<section id="tours" class="section" aria-labelledby="tours-title">
+			<div class="section-inner">
+				<div class="section-head">
+					<div class="reveal">
+						<span class="section-eyebrow">Best Place For You</span>
+						<h2 class="section-title" id="tours-title">Most Popular Tours</h2>
+						<p class="section-sub">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit — where
+							every journey is crafted for unforgettable experiences.
+						</p>
+					</div>
+					<a href="#" class="btn-link reveal">View All →</a>
+				</div>
+
+				<div class="carousel" id="tours-carousel">
+					<button class="car-btn car-prev" aria-label="Previous tour">
+						&#8592;
+					</button>
+					<div class="car-track-wrap">
+						<div class="car-track" id="tours-track">
+							<!-- JS rendered -->
+						</div>
+					</div>
+					<button class="car-btn car-next" aria-label="Next tour">
+						&#8594;
+					</button>
+					<div class="car-dots" id="tours-dots" role="tablist"></div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ABOUT / PLAN YOUR TRIP -->
+		<section id="about" class="section" aria-labelledby="about-title">
+			<div class="section-inner">
+				<div class="about-grid">
+					<div class="about-images reveal reveal-left">
+						<img
+							class="about-img-main"
+							src="https://images.unsplash.com/photo-1522163182402-834f871fd851?w=700&q=80"
+							alt="Group of travellers in the mountains"
+							loading="lazy"
+						/>
+						<img
+							class="about-img-accent"
+							src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=500&q=80"
+							alt="Trekking adventure"
+							loading="lazy"
+						/>
+						<div class="about-badge">
+							<div class="about-badge-num">4.9k</div>
+							<div class="about-badge-label">Happy Travellers</div>
+						</div>
+					</div>
+					<div class="reveal reveal-right">
+						<span class="section-eyebrow">Let's Go Together</span>
+						<h2 class="section-title" id="about-title">
+							Plan Your Trip With Us
+						</h2>
+						<p
+							style="color: var(--muted); line-height: 1.75; margin-bottom: 8px"
+						>
+							Start your adventure with <strong>WanderVista</strong> — fun,
+							easy, and full of unforgettable memories. Lorem ipsum dolor sit
+							amet, consectetur adipiscing elit.
+						</p>
+						<p
+							style="
+								color: var(--muted);
+								line-height: 1.75;
+								margin-bottom: 24px;
+							"
+						>
+							Discover unique destinations, hassle-free travel, and experiences
+							designed to bring people closer. Whether it's a quick weekend
+							escape or a once-in-a-lifetime journey, WanderVista makes every
+							trip special.
+						</p>
+						<div class="about-feats">
+							<div class="about-feat">
+								<div class="about-feat-icon">🗺️</div>
+								<h5>Exclusive Trips</h5>
+								<p>
+									Unique journeys made just for you, with experiences you won't
+									find anywhere else.
+								</p>
+							</div>
+							<div class="about-feat">
+								<div class="about-feat-icon">🧭</div>
+								<h5>Professional Guides</h5>
+								<p>
+									Friendly local experts who make every trip more exciting and
+									stress-free.
+								</p>
+							</div>
+							<div class="about-feat">
+								<div class="about-feat-icon">💰</div>
+								<h5>Affordable Prices</h5>
+								<p>
+									Quality facilities at the best possible prices, so adventure
+									never breaks the bank.
+								</p>
+							</div>
+							<div class="about-feat">
+								<div class="about-feat-icon">🛡️</div>
+								<h5>Safe Travel</h5>
+								<p>
+									Your safety is our priority — every trip is carefully planned
+									and monitored.
+								</p>
+							</div>
+						</div>
+						<a
+							href="#"
+							class="btn-primary"
+							style="
+								display: inline-block;
+								padding: 13px 32px;
+								border-radius: 999px;
+							"
+							>Learn More →</a
+						>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- TESTIMONIALS -->
+		<section id="testimonials" class="section" aria-labelledby="testi-title">
+			<div class="section-inner">
+				<div class="section-head">
+					<div class="reveal">
+						<span class="section-eyebrow">Testimonials</span>
+						<h2 class="section-title" id="testi-title">
+							What Clients Say About Us
+						</h2>
+					</div>
+				</div>
+				<div class="testi-track-wrap">
+					<div class="testi-track" id="testi-track">
+						<div class="testi-card">
+							<div class="testi-stars">★★★★★</div>
+							<p class="testi-text">
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+								eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+								enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+								Everything was perfectly planned and professionally managed —
+								calm, positive, and always motivating.
+							</p>
+							<div class="testi-author">
+								<div class="testi-avatar">AS</div>
+								<div>
+									<div class="testi-name">Alex Smith</div>
+									<div class="testi-role">Traveller · Mountain Trek</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="testi-card">
+							<div class="testi-stars">★★★★★</div>
+							<p class="testi-text">
+								Duis aute irure dolor in reprehenderit in voluptate velit esse
+								cillum dolore eu fugiat nulla pariatur. Everything was
+								well-planned and smoothly executed. A special shoutout to our
+								guide — super helpful, knowledgeable, and motivating throughout.
+								Highly recommended!
+							</p>
+							<div class="testi-author">
+								<div class="testi-avatar">JD</div>
+								<div>
+									<div class="testi-name">Jamie Doe</div>
+									<div class="testi-role">Traveller · Valley Trek</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="testi-card">
+							<div class="testi-stars">★★★★★</div>
+							<p class="testi-text">
+								Excepteur sint occaecat cupidatat non proident, sunt in culpa
+								qui officia deserunt mollit anim id est laborum. The itinerary
+								was well-planned, covering stunning landscapes and local
+								culture. Highly recommend WanderVista!
+							</p>
+							<div class="testi-author">
+								<div class="testi-avatar">MK</div>
+								<div>
+									<div class="testi-name">Morgan Kim</div>
+									<div class="testi-role">Traveller · Highland Tour</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="testi-card">
+							<div class="testi-stars">★★★★★</div>
+							<p class="testi-text">
+								Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+								accusantium doloremque laudantium. From smooth planning to
+								making sure every moment was fun, chill, and hassle-free —
+								everything was on point. No stress, just pure vibes, nature, and
+								good memories.
+							</p>
+							<div class="testi-author">
+								<div class="testi-avatar">RC</div>
+								<div>
+									<div class="testi-name">Riley Carter</div>
+									<div class="testi-role">Traveller · Coastal Escape</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="testi-card">
+							<div class="testi-stars">★★★★★</div>
+							<p class="testi-text">
+								Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit
+								aut fugit. Traveling solo with WanderVista made the experience
+								smooth, safe, and stress-free — from comfortable stays to
+								constant support throughout the entire journey.
+							</p>
+							<div class="testi-author">
+								<div class="testi-avatar">SL</div>
+								<div>
+									<div class="testi-name">Sam Lee</div>
+									<div class="testi-role">Solo Traveller · Forest Trail</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="testi-card">
+							<div class="testi-stars">★★★★★</div>
+							<p class="testi-text">
+								Ut labore et dolore magnam aliquam quaerat voluptatem.
+								Everything was well taken care of — from comfortable stays and
+								good food to smooth coordination. Our trip captain did a
+								fantastic job guiding us and keeping everyone motivated and
+								energized.
+							</p>
+							<div class="testi-author">
+								<div class="testi-avatar">PJ</div>
+								<div>
+									<div class="testi-name">Parker Jones</div>
+									<div class="testi-role">Traveller · Summit Trek</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="testi-controls">
+					<button
+						class="testi-btn"
+						id="testi-prev"
+						aria-label="Previous testimonial"
+					>
+						←
+					</button>
+					<div class="testi-dots" id="testi-dots" role="tablist"></div>
+					<button
+						class="testi-btn"
+						id="testi-next"
+						aria-label="Next testimonial"
+					>
+						→
+					</button>
+				</div>
+			</div>
+		</section>
+
+		<!-- BLOG -->
+		<section id="blog" class="section" aria-labelledby="blog-title">
+			<div class="section-inner">
+				<div class="section-head">
+					<div class="reveal">
+						<span class="section-eyebrow">Our Blog</span>
+						<h2 class="section-title" id="blog-title">News &amp; Articles</h2>
+					</div>
+					<a href="#" class="btn-link reveal">See More →</a>
+				</div>
+				<div class="blog-grid">
+					<article class="blog-card reveal" style="--d: 0.1s">
+						<div class="blog-thumb">
+							<img
+								src="https://images.unsplash.com/photo-1580654843061-8b96fbf51ce5?w=600&q=80"
+								alt="Mountain temple"
+								loading="lazy"
+							/>
+						</div>
+						<div class="blog-body">
+							<div class="blog-date">22 May 2026</div>
+							<h3 class="blog-title">
+								Lorem Ipsum: Top 5 Reasons to Escape the City and Head to the
+								Mountains This Summer
+							</h3>
+							<a href="#" class="blog-read">Read More →</a>
+						</div>
+					</article>
+					<article class="blog-card reveal" style="--d: 0.2s">
+						<div class="blog-thumb">
+							<img
+								src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80"
+								alt="Hidden valley"
+								loading="lazy"
+							/>
+						</div>
+						<div class="blog-body">
+							<div class="blog-date">20 May 2026</div>
+							<h3 class="blog-title">
+								Dolor Sit Amet: Explore the Hidden Paradise of the Northern
+								Highlands in 2026
+							</h3>
+							<a href="#" class="blog-read">Read More →</a>
+						</div>
+					</article>
+					<article class="blog-card reveal" style="--d: 0.3s">
+						<div class="blog-thumb">
+							<img
+								src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80"
+								alt="Scenic trail"
+								loading="lazy"
+							/>
+						</div>
+						<div class="blog-body">
+							<div class="blog-date">19 May 2026</div>
+							<h3 class="blog-title">
+								Consectetur Adipiscing: Best Scenic Routes to Trek in Summer
+								2026 — May &amp; June Guide
+							</h3>
+							<a href="#" class="blog-read">Read More →</a>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- WHY CHOOSE US -->
+		<section id="why" class="section" aria-labelledby="why-title">
+			<div class="section-inner">
+				<div style="text-align: center; margin-bottom: 48px" class="reveal">
+					<span class="section-eyebrow" style="color: #ffd580"
+						>Why Choose Us</span
+					>
+					<h2 class="section-title" id="why-title" style="color: #fff">
+						Why Travel With WanderVista?
+					</h2>
+				</div>
+				<div class="why-grid">
+					<div class="why-card reveal" style="--d: 0.1s">
+						<div class="why-icon">🏔️</div>
+						<h4>Expertly Curated Routes</h4>
+						<p>
+							Every itinerary is researched and tested by our experienced trip
+							captains who know the terrain intimately.
+						</p>
+					</div>
+					<div class="why-card reveal" style="--d: 0.2s">
+						<div class="why-icon">👥</div>
+						<h4>Community of Travellers</h4>
+						<p>
+							Join a like-minded group of adventurers. Our trips are as much
+							about the people as the places.
+						</p>
+					</div>
+					<div class="why-card reveal" style="--d: 0.3s">
+						<div class="why-icon">💳</div>
+						<h4>Transparent Pricing</h4>
+						<p>
+							No hidden charges. What you see is what you pay — quality
+							experiences at budget-friendly prices.
+						</p>
+					</div>
+					<div class="why-card reveal" style="--d: 0.4s">
+						<div class="why-icon">🛡️</div>
+						<h4>Safety First</h4>
+						<p>
+							Comprehensive safety protocols, experienced captains, and 24/7
+							support keep you safe on every adventure.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- NEWSLETTER -->
+		<section id="newsletter" aria-labelledby="newsletter-title">
+			<div class="newsletter-inner reveal">
+				<h3 id="newsletter-title">Get Updated on Latest Trips</h3>
+				<p>
+					Subscribe to get notified about new destinations, upcoming trips, and
+					exclusive deals.
+				</p>
+				<form class="newsletter-form" onsubmit="handleNewsletter(event)">
+					<label for="nl-email" class="sr-only">Email address</label>
+					<input
+						type="email"
+						id="nl-email"
+						placeholder="Your email address"
+						required
+					/>
+					<button type="submit">Subscribe ✈</button>
+				</form>
+			</div>
+		</section>
+
+		<!-- FOOTER -->
+		<footer id="footer">
+			<div class="footer-inner">
+				<div class="footer-top">
+					<div>
+						<div class="footer-logo">Wander<span>Vista</span></div>
+						<p class="footer-about">
+							We specialise in organising group trips and adventure tours. We
+							promise quality facilities at the best possible prices to make
+							your trip wonderful and budget-friendly. Customised tour packages
+							available on weekends and weekdays.
+						</p>
+						<div class="footer-socials">
+							<a href="#" class="footer-social" aria-label="Facebook">f</a>
+							<a href="#" class="footer-social" aria-label="Instagram">in</a>
+							<a href="#" class="footer-social" aria-label="Twitter">𝕏</a>
+							<a href="#" class="footer-social" aria-label="WhatsApp">W</a>
+						</div>
+					</div>
+					<div class="footer-col">
+						<h5>Quick Links</h5>
+						<ul>
+							<li><a href="#">Home</a></li>
+							<li><a href="#">About Us</a></li>
+							<li><a href="#">Blog</a></li>
+							<li><a href="#">Terms &amp; Conditions</a></li>
+							<li><a href="#">Privacy Policy</a></li>
+							<li><a href="#">Feedback</a></li>
+							<li><a href="#">Cancellation Policy</a></li>
+						</ul>
+					</div>
+					<div class="footer-col">
+						<h5>Trips</h5>
+						<ul>
+							<li><a href="#">Treks &amp; Trails</a></li>
+							<li><a href="#">Mountain Valley Tour</a></li>
+							<li><a href="#">Weekend Getaways</a></li>
+							<li><a href="#">Backpacking Trips</a></li>
+							<li><a href="#">Festive Season Tour</a></li>
+							<li><a href="#">New Year Special</a></li>
+						</ul>
+					</div>
+					<div class="footer-col">
+						<h5>Contact</h5>
+						<div class="footer-contact-item">
+							<span class="footer-contact-icon">📞</span>
+							<div>
+								<a href="tel:+18005550199">+1-800-555-0199</a><br />
+								<a href="tel:+18005550188">+1-800-555-0188</a>
+							</div>
+						</div>
+						<div class="footer-contact-item">
+							<span class="footer-contact-icon">✉</span>
+							<div>
+								<a href="mailto:hello@wandervista.com">hello@wandervista.com</a
+								><br />
+								<a href="mailto:info@wandervista.com">info@wandervista.com</a>
+							</div>
+						</div>
+						<div class="footer-contact-item">
+							<span class="footer-contact-icon">📍</span>
+							<div>
+								123 Explorer Lane, Suite 4B,<br />Adventure City, AC 10001
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="footer-bottom">
+					<span>© 2026 WanderVista. All rights reserved.</span>
+					<span>Made with 🏔 for adventurers everywhere</span>
+				</div>
+			</div>
+		</footer>
+
+		<!-- FLOATING BUTTONS -->
+		<div class="float-buttons">
+			<a href="#" class="float-btn float-wa" aria-label="WhatsApp us">
+				<span aria-hidden="true">💬</span>
+				<span class="float-tooltip">WhatsApp Us</span>
+			</a>
+			<a
+				href="tel:+18005550199"
+				class="float-btn float-ph"
+				aria-label="Call us"
+			>
+				<span aria-hidden="true">📞</span>
+				<span class="float-tooltip">Call Now</span>
+			</a>
+		</div>
+
 		<script src="./script.js"></script>
 	</body>
 </html>

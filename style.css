@@ -1,5 +1,7 @@
 @import url(./styles/topbar.css);
 @import url(./styles/navbar.css);
+@import url(./styles/hero.css);
+@import url(./styles/statsbar.css);
 
 :root {
 	--green: #1b5e3b;
@@ -70,14 +72,76 @@ button {
 /* SCROLL REVEAL */
 
 .reveal {
-    opacity: 0;
-    transform: translateY(32px);
-    transition: opacity .6s ease, transform .6s ease;
-  }
-  .reveal.visible {
-    opacity: 1;
-    transform: none;
-  }
-  .reveal-left  { transform: translateX(-40px); }
-  .reveal-right { transform: translateX(40px); }
-  .reveal-left.visible, .reveal-right.visible { transform: none; }
+	opacity: 0;
+	transform: translateY(32px);
+	transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.visible {
+	opacity: 1;
+	transform: none;
+}
+.reveal-left {
+	transform: translateX(-40px);
+}
+.reveal-right {
+	transform: translateX(40px);
+}
+.reveal-left.visible,
+.reveal-right.visible {
+	transform: none;
+}
+
+/* SECTION COMMONS */
+.section {
+	padding: 80px 24px;
+}
+.section-inner {
+	max-width: 1260px;
+	margin: auto;
+}
+.section-eyebrow {
+	display: inline-block;
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--orange);
+	margin-bottom: 10px;
+}
+.section-title {
+	font-family: var(--ff-head);
+	font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+	line-height: 1.2;
+	color: var(--ink);
+	margin-bottom: 14px;
+}
+.section-sub {
+	color: var(--muted);
+	max-width: 540px;
+	font-size: 0.95rem;
+}
+.section-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+	margin-bottom: 44px;
+	flex-wrap: wrap;
+	gap: 16px;
+}
+.btn-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 0.88rem;
+	font-weight: 700;
+	color: var(--green);
+	padding: 10px 22px;
+	border: 2px solid var(--green);
+	border-radius: 999px;
+	transition: background var(--transition), color var(--transition);
+	white-space: nowrap;
+}
+.btn-link:hover {
+	background: var(--green);
+	color: #fff;
+}
