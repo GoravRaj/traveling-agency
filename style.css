@@ -2,6 +2,16 @@
 @import url(./styles/navbar.css);
 @import url(./styles/hero.css);
 @import url(./styles/statsbar.css);
+@import url(./styles/tour-categories.css);
+@import url(./styles/destinations.css);
+@import url(./styles/tours.css);
+@import url(./styles/about.css);
+@import url(./styles/testimonials.css);
+@import url(./styles/blog.css);
+@import url(./styles/whyus.css);
+@import url(./styles/newsletter.css);
+@import url(./styles/footer.css);
+
 
 :root {
 	--green: #1b5e3b;
@@ -144,4 +154,316 @@ button {
 .btn-link:hover {
 	background: var(--green);
 	color: #fff;
+}
+
+/* FLOATING BUTTONS */
+
+.float-buttons {
+	position: fixed;
+	bottom: 28px;
+	right: 24px;
+	z-index: 900;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+.float-btn {
+	width: 52px;
+	height: 52px;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 1.4rem;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+	transition: transform var(--transition), box-shadow var(--transition);
+	color: #fff;
+}
+.float-btn:hover {
+	transform: translateY(-3px) scale(1.08);
+	box-shadow: 0 8px 28px rgba(0, 0, 0, 0.25);
+}
+.float-wa {
+	background: #25d366;
+}
+.float-ph {
+	background: var(--green);
+}
+.float-tooltip {
+	position: absolute;
+	right: 60px;
+	background: rgba(0, 0, 0, 0.8);
+	color: #fff;
+	font-size: 0.73rem;
+	padding: 4px 10px;
+	border-radius: 6px;
+	white-space: nowrap;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.2s;
+}
+.float-btn:hover .float-tooltip {
+	opacity: 1;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+	.tours-grid {
+		grid-template-columns: repeat(3, 1fr);
+	}
+	.categories-grid {
+		grid-template-columns: repeat(3, 1fr);
+	}
+	.cat-card:first-child {
+		grid-column: span 1;
+	}
+}
+@media (max-width: 900px) {
+	.dest-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+	.about-grid {
+		grid-template-columns: 1fr;
+		gap: 40px;
+	}
+	.about-images {
+		height: 360px;
+	}
+	.footer-top {
+		grid-template-columns: 1fr 1fr;
+	}
+	.why-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+	.blog-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+@media (max-width: 768px) {
+	.nav-links,
+	.nav-cta {
+		display: none;
+	}
+	.hamburger {
+		display: flex;
+	}
+	.tours-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+	.categories-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+	.cat-card:first-child {
+		grid-column: span 2;
+	}
+	.topbar-links {
+		display: none;
+	}
+	.section {
+		padding: 56px 20px;
+	}
+	.about-feat {
+		padding: 14px 12px;
+	}
+}
+@media (max-width: 520px) {
+	.tours-grid,
+	.dest-grid,
+	.blog-grid {
+		grid-template-columns: 1fr;
+	}
+	.categories-grid {
+		grid-template-columns: 1fr 1fr;
+	}
+	.cat-card:first-child {
+		grid-column: span 2;
+	}
+	.footer-top {
+		grid-template-columns: 1fr;
+		gap: 32px;
+	}
+	.why-grid {
+		grid-template-columns: 1fr 1fr;
+	}
+	.testi-card {
+		flex: 0 0 300px;
+	}
+	.about-feats {
+		grid-template-columns: 1fr;
+	}
+	.newsletter-form {
+		flex-direction: column;
+	}
+	.newsletter-form input,
+	.newsletter-form button {
+		border-radius: 12px;
+		width: 100%;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	.hero-bg,
+	.hero-lines::before,
+	.hero-lines::after,
+	.hero-scroll-line {
+		animation: none !important;
+		transition: none !important;
+	}
+	.reveal {
+		opacity: 1 !important;
+		transform: none !important;
+	}
+}
+
+
+/* SHARED CAROUSEL */
+
+/* Remove old grid rules for these two sections */
+.categories-grid {
+	display: none;
+}
+.tours-grid {
+	display: none;
+}
+
+.carousel {
+	position: relative;
+	padding: 0 56px; 
+}
+
+.car-track-wrap {
+	overflow: hidden;
+	border-radius: var(--radius);
+}
+
+.car-track {
+	display: flex;
+	gap: 20px;
+	transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+	will-change: transform;
+}
+
+/*  Arrow buttons */
+.car-btn {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	z-index: 10;
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	background: #fff;
+	border: 2px solid var(--green);
+	color: var(--green);
+	font-size: 1.1rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-shadow: var(--shadow);
+	transition: background var(--transition), color var(--transition),
+		transform var(--transition), box-shadow var(--transition);
+	/* keep above the dot row */
+	margin-top: -18px;
+}
+.car-btn:hover {
+	background: var(--green);
+	color: #fff;
+	box-shadow: var(--shadow-lg);
+}
+.car-btn:disabled {
+	opacity: 0.35;
+	cursor: not-allowed;
+	transform: translateY(-50%);
+}
+.car-prev {
+	left: 0;
+}
+.car-next {
+	right: 0;
+}
+
+/* Dot row */
+.car-dots {
+	display: flex;
+	justify-content: center;
+	gap: 8px;
+	margin-top: 24px;
+}
+.car-dot {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: var(--line);
+	border: none;
+	cursor: pointer;
+	transition: background var(--transition), width var(--transition);
+	padding: 0;
+}
+.car-dot.active {
+	background: var(--green);
+	width: 24px;
+	border-radius: 4px;
+}
+
+/* CATEGORY CAROUSEL CARDS */
+   #cat-carousel .cat-card {
+	flex: 0 0 calc((100% - 40px) / 3);
+	aspect-ratio: 3/4;
+	border-radius: var(--radius);
+	overflow: hidden;
+	position: relative;
+	cursor: pointer;
+}
+#cat-carousel .cat-card img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.5s ease;
+}
+#cat-carousel .cat-card:hover img {
+	transform: scale(1.07);
+}
+
+/* 
+   TOURS CAROUSEL CARDS  (keep existing .tour-card styles)
+*/
+#tours-carousel .tour-card {
+	flex: 0 0 calc((100% - 60px) / 4);
+	min-width: 0;
+}
+
+/* RESPONSIVE OVERRIDES */
+@media (max-width: 1100px) {
+	#tours-carousel .tour-card {
+		flex: 0 0 calc((100% - 40px) / 3);
+	}
+}
+
+@media (max-width: 900px) {
+	#cat-carousel .cat-card {
+		flex: 0 0 calc((100% - 20px) / 2);
+	}
+	#tours-carousel .tour-card {
+		flex: 0 0 calc((100% - 20px) / 2);
+	}
+}
+
+@media (max-width: 600px) {
+	.carousel {
+		padding: 0 40px;
+	}
+	.car-btn {
+		width: 36px;
+		height: 36px;
+		font-size: 0.9rem;
+	}
+
+	#cat-carousel .cat-card {
+		flex: 0 0 80%;
+	}
+	#tours-carousel .tour-card {
+		flex: 0 0 85%;
+	}
 }

@@ -402,3 +402,4 @@ document.addEventListener('DOMContentLoaded', () => {
     // Hero zoom animation
     document.getElementById('hero')?.classList.add('loaded');
 });
+

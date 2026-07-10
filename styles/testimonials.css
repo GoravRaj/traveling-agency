@@ -1,0 +1,119 @@
+#testimonials {
+	background: var(--canvas);
+	overflow: hidden;
+}
+.testi-track-wrap {
+	overflow: hidden;
+	position: relative;
+	margin: 0 -24px;
+	padding: 0 24px;
+}
+.testi-track {
+	display: flex;
+	gap: 24px;
+	transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.testi-card {
+	flex: 0 0 380px;
+	background: #fff;
+	border-radius: var(--radius);
+	padding: 28px;
+	box-shadow: var(--shadow);
+	position: relative;
+}
+.testi-card::before {
+	content: '"';
+	position: absolute;
+	top: 16px;
+	right: 24px;
+	font-family: var(--ff-head);
+	font-size: 5rem;
+	line-height: 1;
+	color: var(--green-light);
+}
+.testi-stars {
+	color: #f5a623;
+	font-size: 0.9rem;
+	margin-bottom: 12px;
+}
+.testi-text {
+	font-size: 0.88rem;
+	color: var(--muted);
+	line-height: 1.7;
+	margin-bottom: 20px;
+	display: -webkit-box;
+	-webkit-line-clamp: 5;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+.testi-author {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding-top: 16px;
+	border-top: 1px solid var(--line);
+}
+.testi-avatar {
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	object-fit: cover;
+	background: var(--green-light);
+	flex-shrink: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-weight: 700;
+	color: var(--green);
+	font-size: 0.9rem;
+}
+.testi-name {
+	font-weight: 700;
+	font-size: 0.9rem;
+}
+.testi-role {
+	font-size: 0.75rem;
+	color: var(--muted);
+}
+
+.testi-controls {
+	display: flex;
+	justify-content: center;
+	gap: 12px;
+	margin-top: 32px;
+}
+.testi-btn {
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	border: 2px solid var(--green);
+	background: transparent;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: var(--green);
+	font-size: 1rem;
+	transition: background var(--transition), color var(--transition);
+}
+.testi-btn:hover {
+	background: var(--green);
+	color: #fff;
+}
+.testi-dots {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+.testi-dot {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: var(--line);
+	transition: background var(--transition), width var(--transition);
+	border: none;
+}
+.testi-dot.active {
+	background: var(--green);
+	width: 24px;
+	border-radius: 4px;
+}

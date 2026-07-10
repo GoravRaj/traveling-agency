@@ -1,0 +1,83 @@
+#about {
+	overflow: hidden;
+}
+.about-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 72px;
+	align-items: center;
+}
+.about-images {
+	position: relative;
+	height: 520px;
+}
+.about-img-main {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 72%;
+	height: 85%;
+	border-radius: 18px;
+	object-fit: cover;
+	box-shadow: var(--shadow-lg);
+}
+.about-img-accent {
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	width: 52%;
+	height: 55%;
+	border-radius: 18px;
+	object-fit: cover;
+	box-shadow: var(--shadow-lg);
+	border: 6px solid #fff;
+}
+.about-badge {
+	position: absolute;
+	top: 38%;
+	right: 4%;
+	background: var(--green);
+	color: #fff;
+	border-radius: 14px;
+	padding: 18px 20px;
+	text-align: center;
+	box-shadow: var(--shadow-lg);
+}
+.about-badge-num {
+	font-family: var(--ff-head);
+	font-size: 2rem;
+	font-weight: 700;
+	color: #ffd580;
+	line-height: 1;
+}
+.about-badge-label {
+	font-size: 0.72rem;
+	margin-top: 4px;
+	opacity: 0.8;
+}
+
+.about-feats {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+	margin: 28px 0;
+}
+.about-feat {
+	background: var(--canvas);
+	border-radius: 12px;
+	padding: 18px 16px;
+	border-left: 3px solid var(--green);
+}
+.about-feat-icon {
+	font-size: 1.4rem;
+	margin-bottom: 8px;
+}
+.about-feat h5 {
+	font-size: 0.88rem;
+	font-weight: 700;
+	margin-bottom: 4px;
+}
+.about-feat p {
+	font-size: 0.78rem;
+	color: var(--muted);
+}

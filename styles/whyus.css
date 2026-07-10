@@ -1,0 +1,39 @@
+#why {
+	background: var(--green);
+	color: #fff;
+}
+.why-grid {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 32px;
+}
+.why-card {
+	text-align: center;
+}
+.why-icon {
+	width: 64px;
+	height: 64px;
+	background: rgba(255, 255, 255, 0.1);
+	border-radius: 16px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 1.6rem;
+	margin: 0 auto 16px;
+	transition: background var(--transition), transform var(--transition);
+}
+.why-card:hover .why-icon {
+	background: var(--orange);
+	transform: translateY(-4px);
+}
+.why-card h4 {
+	font-size: 1rem;
+	font-weight: 700;
+	margin-bottom: 8px;
+	color: #ffd580;
+}
+.why-card p {
+	font-size: 0.83rem;
+	color: rgba(255, 255, 255, 0.7);
+	line-height: 1.6;
+}
