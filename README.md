@@ -1,3 +1,3 @@
 # traveling-agency
 
-A traveling agency webpage 
+An imagenary  traveling agency called wandervista webpage 

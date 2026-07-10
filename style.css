@@ -1,0 +1,83 @@
+@import url(./styles/topbar.css);
+@import url(./styles/navbar.css);
+
+:root {
+	--green: #1b5e3b;
+	--green-mid: #2e7d52;
+	--green-light: #e8f5ee;
+	--orange: #f07c2a;
+	--orange-dark: #c96219;
+	--ink: #1a1a1a;
+	--muted: #5c6370;
+	--line: #e4e8ef;
+	--canvas: #f5f7fa;
+	--white: #ffffff;
+
+	--ff-head: "Playfair Display", Georgia, serif;
+	--ff-body: "Plus Jakarta Sans", system-ui, sans-serif;
+
+	--radius: 14px;
+	--shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+	--shadow-lg: 0 12px 48px rgba(0, 0, 0, 0.14);
+
+	--transition: 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* RESET */
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+html {
+	scroll-behavior: smooth;
+}
+body {
+	font-family: var(--ff-body);
+	color: var(--ink);
+	background: var(--white);
+	line-height: 1.6;
+}
+img {
+	max-width: 100%;
+	display: block;
+}
+a {
+	text-decoration: none;
+	color: inherit;
+}
+ul {
+	list-style: none;
+}
+button {
+	cursor: pointer;
+	font-family: inherit;
+	border: none;
+	background: none;
+}
+
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	clip: rect(0, 0, 0, 0);
+	overflow: hidden;
+}
+
+/* SCROLL REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity .6s ease, transform .6s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: none;
+  }
+  .reveal-left  { transform: translateX(-40px); }
+  .reveal-right { transform: translateX(40px); }
+  .reveal-left.visible, .reveal-right.visible { transform: none; }

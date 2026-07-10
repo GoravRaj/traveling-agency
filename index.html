@@ -1,13 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css" type="text/css">
-    <title>Document</title>
-</head>
-<body>
-    
-    <script src="./script.js"></script>
-</body>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="style.css" type="text/css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<title>WanderVista – Your Most Reliable Travel Community</title>
+	</head>
+	<body>
+        <!-- TOP BAR -->
+		<div id="topbar">
+			<div class="inner">
+				<div class="topbar-links">
+					<a href="#">Weekend Getaways</a>
+					<a href="#">Pilgrimage Tours</a>
+					<a href="#">Contact</a>
+				</div>
+				<div class="topbar-contact">
+					<a href="tel:+18005550199">📞 +1-800-555-0199</a>
+					<a href="mailto:hello@wandervista.com">✉ hello@wandervista.com</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- NAVBAR -->
+		<nav id="navbar" role="navigation" aria-label="Main navigation">
+			<div class="nav-inner">
+				<a href="#" class="nav-logo" aria-label="WanderVista home">
+					<div class="nav-logo-icon" aria-hidden="true">🏔</div>
+					Wander<span>Vista</span>
+				</a>
+				<ul class="nav-links">
+					<li class="active"><a href="#hero">Home</a></li>
+					<li><a href="#">Weekend Trips</a></li>
+					<li><a href="#">Mountain Tours</a></li>
+					<li><a href="#">Backpacking</a></li>
+					<li><a href="#">Treks &amp; Trails</a></li>
+					<li>
+						<a href="#">All Trips ▾</a>
+						<ul class="dropdown">
+							<li><a href="#">Treks &amp; Trails</a></li>
+							<li><a href="#">Mountain Valley Tour</a></li>
+							<li><a href="#">Weekend Getaways</a></li>
+							<li><a href="#">Backpacking Trips</a></li>
+							<li><a href="#">Pilgrimage Package</a></li>
+							<li><a href="#">Festive Season Tour</a></li>
+							<li><a href="#">New Year Special</a></li>
+						</ul>
+					</li>
+					<li><a href="#">Blog</a></li>
+				</ul>
+				<a href="tel:+18005550199" class="nav-cta">📞 Book Now</a>
+				<button
+					class="hamburger"
+					id="hamburger-btn"
+					aria-label="Open menu"
+					aria-expanded="false"
+				>
+					<span></span><span></span><span></span>
+				</button>
+			</div>
+		</nav>
+        
+		<script src="./script.js"></script>
+	</body>
 </html>

@@ -1,0 +1,138 @@
+#navbar {
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+	background: #fff;
+	box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+	transition: box-shadow var(--transition);
+}
+.nav-inner {
+	max-width: 1260px;
+	margin: auto;
+	padding: 0 24px;
+	height: 68px;
+	display: flex;
+	align-items: center;
+	gap: 32px;
+}
+.nav-logo {
+	font-family: var(--ff-head);
+	font-size: 1.55rem;
+	font-weight: 700;
+	color: var(--green);
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-shrink: 0;
+}
+.nav-logo span {
+	color: var(--orange);
+}
+.nav-logo-icon {
+	width: 36px;
+	height: 36px;
+	background: var(--green);
+	border-radius: 8px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #fff;
+	font-size: 1.1rem;
+}
+.nav-links {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	flex: 1;
+}
+.nav-links > li {
+	position: relative;
+}
+.nav-links > li > a {
+	display: block;
+	padding: 8px 13px;
+	font-size: 0.88rem;
+	font-weight: 600;
+	color: var(--ink);
+	border-radius: 8px;
+	transition: background var(--transition), color var(--transition);
+	white-space: nowrap;
+}
+.nav-links > li > a:hover,
+.nav-links > li.active > a {
+	background: var(--green-light);
+	color: var(--green);
+}
+/* Dropdown */
+.dropdown {
+	position: absolute;
+	top: calc(100% + 8px);
+	left: 0;
+	min-width: 240px;
+	background: #fff;
+	border-radius: var(--radius);
+	box-shadow: var(--shadow-lg);
+	padding: 10px;
+	opacity: 0;
+	pointer-events: none;
+	transform: translateY(8px);
+	transition: opacity var(--transition), transform var(--transition);
+}
+.nav-links > li:hover .dropdown {
+	opacity: 1;
+	pointer-events: auto;
+	transform: none;
+}
+.dropdown a {
+	display: block;
+	padding: 9px 14px;
+	font-size: 0.85rem;
+	font-weight: 500;
+	border-radius: 8px;
+	transition: background var(--transition), color var(--transition);
+}
+.dropdown a:hover {
+	background: var(--green-light);
+	color: var(--green);
+}
+
+.nav-cta {
+	margin-left: auto;
+	background: var(--orange);
+	color: #fff;
+	padding: 10px 22px;
+	border-radius: 999px;
+	font-size: 0.88rem;
+	font-weight: 700;
+	white-space: nowrap;
+	transition: background var(--transition), transform var(--transition);
+	flex-shrink: 0;
+}
+.nav-cta:hover {
+	background: var(--orange-dark);
+	transform: translateY(-1px);
+}
+
+.hamburger {
+	display: none;
+	flex-direction: column;
+	gap: 5px;
+	padding: 8px;
+	margin-left: auto;
+}
+.hamburger span {
+	width: 24px;
+	height: 2px;
+	background: var(--green);
+	border-radius: 99px;
+	transition: transform 0.3s, opacity 0.3s;
+}
+.hamburger.open span:nth-child(1) {
+	transform: translateY(7px) rotate(45deg);
+}
+.hamburger.open span:nth-child(2) {
+	opacity: 0;
+}
+.hamburger.open span:nth-child(3) {
+	transform: translateY(-7px) rotate(-45deg);
+}

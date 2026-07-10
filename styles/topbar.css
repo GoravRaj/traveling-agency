@@ -1,0 +1,31 @@
+#topbar {
+	background: var(--green);
+	color: #fff;
+	font-size: 0.8rem;
+	padding: 7px 0;
+}
+#topbar .inner {
+	max-width: 1260px;
+	margin: auto;
+	padding: 0 24px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+#topbar a {
+	color: #c8f0d8;
+	transition: color var(--transition);
+}
+#topbar a:hover {
+	color: #fff;
+}
+.topbar-links {
+	display: flex;
+	gap: 20px;
+}
+.topbar-contact {
+	display: flex;
+	gap: 20px;
+}
